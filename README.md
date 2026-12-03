@@ -997,6 +997,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 | [0145-binary-tree-postorder-traversal](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [1202-smallest-string-with-swaps](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -1131,6 +1132,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 | [0301-remove-invalid-parentheses](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1263-minimum-moves-to-move-a-box-to-their-target-location](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1263-minimum-moves-to-move-a-box-to-their-target-location) |
 | [1267-count-servers-that-communicate](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
@@ -1164,6 +1166,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/0133-clone-graph) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [2076-process-restricted-friend-requests](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -1185,6 +1188,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/3620-network-recovery-pathways) |
 ## Design
 |  |
@@ -1335,4 +1339,8 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nashrahjaan53-code/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
